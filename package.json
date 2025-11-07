@@ -1,0 +1,13 @@
+{
+  "name": "ecommerce-system",
+  "version": "1.0.0",
+  "description": "ES6+ Modules and Classes Exercise - E-Commerce System",
+  "type": "module",
+  "main": "demo.js",
+  "scripts": {
+    "start": "node demo.js"
+  },
+  "keywords": ["es6", "modules", "classes", "oop", "ecommerce"],
+  "author": "",
+  "license": "MIT"
+}
